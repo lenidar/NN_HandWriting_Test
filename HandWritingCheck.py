@@ -1,24 +1,3 @@
-"""
-================================================
-  Handwriting Recognition — Console App
-================================================
-
-WHAT THIS DOES:
-  - Loads the trained HandwritingDetector.keras model
-  - Asks you for an image path
-  - Preprocesses the image the same way the model was trained
-  - Outputs the predicted text and confidence per character
-
-REQUIREMENTS:
-  pip install tensorflow keras opencv-python numpy
-
-HOW TO RUN:
-  python3 handwriting_app.py
-
-NOTE:
-  Make sure HandwritingDetector.keras is in the same folder as this script.
-"""
-
 # ── Imports ────────────────────────────────────────────────────────────────────
 import os
 import cv2
